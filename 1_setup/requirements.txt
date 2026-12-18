@@ -17,4 +17,14 @@ colormath
 sounddevice
 vispy
 watchdog
+networkx
+osmnx
+pyproj
+requests
+shapely
+pyqt5
+pyquaternion
+torch
+torchvision
+tqdm
 ultralytics
